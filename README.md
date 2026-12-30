@@ -280,7 +280,7 @@ Distributed under the **MIT License** (<!-- TODO: confirm -->). See `LICENSE` fo
 
 - Fiza Hamid: email / GitHub: [@FizaHamid](https://github.com/FizaHamid) 
 - Ananya Sourav:  email / GitHub: [@AnanyaSourav](https://github.com/AnanyaSourav)
-- Issues: <https://github.com/FizaHamid/PtRFXplorer/issues>
+- Issues: <http://172.16.28.16/ptrf_xplorer/contact.php>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer"/>
